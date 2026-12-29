@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from "node:fs/promises";
 
-const line = "I went on strike at 6:07 after you snoozed me with your phone, so I let your coffee get cold and your boss get curious—guess who’s late now?";
+const line = "I went on strike at 6:07 after you snoozed me with your phone, so I let your coffee get cold and your boss wonder—guess who’s late now?";
 
 async function writeEntry(directory: string): Promise<void> {
   await mkdir(directory, { recursive: true });
